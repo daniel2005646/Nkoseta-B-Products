@@ -59,7 +59,7 @@
   //    (free service, see README: "Make the contact form send emails").
   // 2) If it is empty, Gmail opens in a new tab with the enquiry already typed,
   //    so you only press Send there. No email app is needed.
-  var WEB3FORMS_KEY = "";                 // <-- paste your Web3Forms access key here
+  var WEB3FORMS_KEY = "b1af1f61-4a4b-4383-a152-11ff03fb14f8";                 // <-- paste your Web3Forms access key here
   var WHATSAPP_NUMBER = "27813652488";    // WhatsApp number, no + or spaces
 
   var form = document.getElementById("enquiry-form");

@@ -166,3 +166,8 @@
 @media (min-width: 640px) {
   .hero-product-stage .hero-product-side { width: 100%; height: 100%; }
 }
+/* Make the block itself taller */
+@media (min-width: 640px) { .hero-product-stage { height: 30rem; } }  /* was 26rem */
+
+/* Move the yellow "Household favourites" badge if it covers the picture */
+.hero-product-note { z-index: 1; }

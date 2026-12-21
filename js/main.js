@@ -181,10 +181,5 @@ override = """
   width: 100%;
   height: 100%;
   object-fit: contain;
-  padding: 0rem;
+  padding: 2rem;
 }
-@media (min-width: 640px) {
-  .hero-product-stage .hero-product-side { width: 100%; height: 100%; }
-  .hero-product-stage { height: 30rem; }
-}
-.hero-product-note { z-index: 1; }

@@ -153,7 +153,6 @@
     });
   }
 })();
-
 /* Make the hero picture fill its block */
 .hero-product-stage .hero-product-side {
   left: 0;

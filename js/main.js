@@ -181,13 +181,10 @@ override = """
   width: 100%;
   height: 100%;
   object-fit: contain;
-  padding: 2rem;
+  padding: 0rem;
 }
 @media (min-width: 640px) {
   .hero-product-stage .hero-product-side { width: 100%; height: 100%; }
   .hero-product-stage { height: 30rem; }
 }
 .hero-product-note { z-index: 1; }
-"""
-open("/mnt/agents/output/styles.css","w").write(css + override)
-print("saved", len(css+override), "chars")
